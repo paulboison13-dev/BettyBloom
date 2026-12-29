@@ -107,13 +107,6 @@ notification management.
 
 ---
 
-## 📱 Application Screenshots
-
-Application screenshots and interface previews will be
-added to this section.
-
----
-
 ## 🛠️ Technologies and Development Stack
 
 | Category | Technologies |
