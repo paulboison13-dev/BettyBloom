@@ -33,7 +33,6 @@ Empowering women to understand their bodies, manage their reproductive health an
 - [About BettyBloom](#about-bettybloom)
 - [Project Overview](#project-overview)
 - [Key Features](#key-features)
-- [Application Screenshots](#application-screenshots)
 - [Technologies and Development Stack](#technologies-and-development-stack)
 - [System Architecture](#system-architecture)
 - [My Role as the Developer](#my-role-as-the-developer)
@@ -207,22 +206,6 @@ A dedicated web-based administrative dashboard supports the management and maint
 - Notification management.
 - Administrative monitoring.
 - System maintenance.
-
----
-
-<a id="application-screenshots"></a>
-
-## 📱 Application Screenshots
-
-The application features a responsive interface designed around simplicity, accessibility and a consistent visual identity.
-
-| Dashboard | Menstrual Calendar | Pregnancy Mode |
-|:---------:|:------------------:|:--------------:|
-| Coming Soon | Coming Soon | Coming Soon |
-
-| Partner Sharing | Notifications | User Profile |
-|:---------------:|:-------------:|:------------:|
-| Coming Soon | Coming Soon | Coming Soon |
 
 ---
 
